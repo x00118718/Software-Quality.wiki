@@ -1,8 +1,8 @@
-Quality in software can be defined as two different things:
+## <u>Quality in software can be defined as two different things:<u>
 
-1. Software functional quality
+### 1. Software <u>functional<u> quality
 
-2. Software structural quality
+### 2. Software <u>structural<u> quality
 
 Software functional quality reflects how well it complies with or conforms to a given design, based on functional requirements or  specifications.
 
