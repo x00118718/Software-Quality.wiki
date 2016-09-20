@@ -1,10 +1,8 @@
 # <u>Welcome to the Software-Quality wiki!<u>
 
-### *Articulate the concept of quality in software*
+[### *Articulate the concept of quality in software*](https://github.com/x00118718/Software-Quality/wiki/quality-in-software)
 
-The concept of quality in software can be defined as [ [1] ]
 
-[1]: https://google.com
 
 
 
